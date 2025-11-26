@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\__LABORATORIES\\__clone\\MyGarden\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|c:\\__laboratories\\__clone\\mygarden\\assets\\script\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|c:\\__laboratories\\__clone\\mygarden\\assets\\script\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|c:\\__laboratories\\__clone\\mygarden\\assets\\script\\registermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4A89E7-B5E2-6881-BC1E-526F3364A211}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\registermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\UIManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\UIManager.cs",
+              "ToolTip": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\UIManager.cs",
+              "RelativeToolTip": "Assets\\Script\\UIManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:58:43.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogInManager.cs",
+              "DocumentMoniker": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\LogInManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LogInManager.cs",
+              "ToolTip": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\LogInManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LogInManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T11:56:41.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegisterManager.cs",
+              "DocumentMoniker": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\RegisterManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\RegisterManager.cs",
+              "ToolTip": "C:\\__LABORATORIES\\__clone\\MyGarden\\Assets\\Script\\RegisterManager.cs",
+              "RelativeToolTip": "Assets\\Script\\RegisterManager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T14:16:26.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
