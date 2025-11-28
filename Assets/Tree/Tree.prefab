@@ -3452,6 +3452,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -20, y: 14, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 341
+      m_TileSpriteIndex: 341
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - m_RefCount: 1
@@ -4136,6 +4146,8 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: f18503d0f71e0ec4890aae4408b7248c, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: dc0a81d5c29a8bd4caf55c14d23272a3, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a679c848cf57f0a4f8dabf407423b377, type: 2}
   m_TileSpriteArray:
   - m_RefCount: 1
     m_Data: {fileID: 8490642196906846815, guid: b490a6f92932f2e4e935377b7d458a17, type: 3}
@@ -4819,8 +4831,10 @@ Tilemap:
     m_Data: {fileID: 1975299156603134959, guid: 8dcabf639cb1ff14f8645238ff48bc70, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 1442072340396596905, guid: 8dcabf639cb1ff14f8645238ff48bc70, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 21300000, guid: 4239edb7321530e449bb131c359c2f6d, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 341
+  - m_RefCount: 342
     m_Data:
       e00: 1
       e01: 0
@@ -4839,13 +4853,13 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 341
+  - m_RefCount: 342
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: -1, y: -25, z: 0}
-  m_Size: {x: 22, y: 26, z: 1}
+  m_Origin: {x: -20, y: -25, z: 0}
+  m_Size: {x: 41, y: 40, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -4910,7 +4924,7 @@ TilemapRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 1.5, y: 1.6875, z: 0}
+  m_ChunkCullingBounds: {x: 5.125, y: 6.375, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
@@ -4958,11 +4972,11 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6467118065987318096}
   m_Enabled: 1
-  m_CellSize: {x: 4, y: 4.375, z: 0}
+  m_CellSize: {x: 11.25, y: 13.75, z: 0}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &8375900246143504494
+--- !u!114 &746218793873200294
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
